@@ -1,6 +1,7 @@
 import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
 import 'package:jaspr_lucide/jaspr_lucide.dart' hide Target;
+import 'package:paper_port/components/brand_icons.dart';
 
 typedef SocialLink = ({Component icon, String name, String url});
 

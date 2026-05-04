@@ -2,6 +2,7 @@ import 'package:jaspr/dom.dart';
 import 'package:jaspr/jaspr.dart';
 import 'package:jaspr_lucide/jaspr_lucide.dart' hide Router, Target;
 import 'package:jaspr_router/jaspr_router.dart';
+import 'package:paper_port/components/brand_icons.dart';
 import 'package:paper_port/services/scroll_services.dart';
 import 'package:universal_web/web.dart';
 

@@ -13,8 +13,7 @@ class ViewCvPage extends StatefulComponent {
 class ViewCvPageState extends State<ViewCvPage> {
   bool showPdf = false;
 
-  final resumeLink =
-      'https://zmozkivkhopoeutpnnum.supabase.co/storage/v1/object/public/images//Shreeman-Arjun-Sahu-FlowCV-Resume-20250716.pdf';
+  final resumeLink = 'https://portfolio.shreeman.dev/resume';
   late final JSFunction scrollCallback;
   @override
   void initState() {
